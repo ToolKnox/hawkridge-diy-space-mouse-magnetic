@@ -160,6 +160,8 @@ On Windows the sketch sends the Windows key instead of Cmd (`KEY_LEFT_GUI` in `g
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-diy-space-mouse-magnetic/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=diy-space-mouse-magnetic)
 - [Bill of Material (PDF)](docs/DIY%20Magnetic%20Space%20Mouse%20for%20Fusion%20360%20with%20QT%20Py%20RP2040%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/DIY%20Magnetic%20Space%20Mouse%20for%20Fusion%20360%20with%20QT%20Py%20RP2040%20-%20Build%20Guide.pdf)
 
