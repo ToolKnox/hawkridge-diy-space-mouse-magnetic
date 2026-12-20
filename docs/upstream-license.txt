@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/ by Salim Benbouziyane (Instructables salimbenbouz; GitHub sb-ocr).
+Covers the article text, the attached files and the author photos.
+GitHub repo https://github.com/sb-ocr/diy-spacemouse @ 202f05a19c7d95d8b3e034d9264fd0a5c162fc92: LICENSE file = CC BY-NC-SA 4.0 full text (covers STL, STEP, sketch, add-in).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt

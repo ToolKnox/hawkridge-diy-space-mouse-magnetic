@@ -1,0 +1,1113 @@
+{
+    "favorites": 1223,
+    "featureFlag": true,
+    "keywords": [
+        "Space Mouse",
+        "Magnetometer",
+        "Fusion 360",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "randofo",
+    "urlString": "DIY-Space-Mouse-for-Fusion-360-Using-Magnets",
+    "downloadUrl": "https://content.instructables.com/FZ5/QVAP/LJBFX94D/FZ5QVAPLJBFX94D.webp",
+    "publishDate": "2023-06-28 08:26:14.0",
+    "usesAutodeskSoftware": true,
+    "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/",
+    "title": "DIY Space Mouse for Fusion 360 Using Magnets",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "fusion360"
+    ],
+    "supplies": "<h3>UPDATE ⚠️ I've made a new iteration of this project. Check out the new Instructable →<\/h3><h3><a href=\"https://www.instructables.com/CAD-Mouse-MK2-a-6DoF-Space-Mouse-Using-Magnets/\" rel=\"noopener noreferrer\">CAD Mouse MK2: A 6DoF Space Mouse Using Magnets<\/a><\/h3><h3><br><\/h3><h3>Parts<\/h3><ol><li data-list=\"bullet\">1 × QT Py RP2040 <a href=\"https://www.adafruit.com/product/4900\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><li data-list=\"bullet\">1 × TLV493D Triple-Axis Magnetometer <a href=\"https://www.adafruit.com/product/4366\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><li data-list=\"bullet\">1 × STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long <a href=\"https://www.adafruit.com/product/4210\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><li data-list=\"bullet\">2 × Tactile Button switch (6mm) <a href=\"https://www.adafruit.com/product/367\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><li data-list=\"bullet\">3 × Adafruit LED Sequins - Emerald Green (optional) <a href=\"https://www.adafruit.com/product/1756\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><li data-list=\"bullet\">4 × Rubber Bumper Feet <a href=\"https://www.adafruit.com/product/550\" rel=\"nofollow noopener noreferrer\">Adafruit<\/a><\/li><\/ol><h3><br><\/h3><h3>Hardware<\/h3><ol><li data-list=\"bullet\">Round Magnets <a href=\"https://geni.us/0oCmMH\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li class=\"ql-indent-1\" data-list=\"bullet\">6 × (6 × 2mm)<\/li><li data-list=\"bullet\">Springs <a href=\"https://geni.us/mm5tB\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li class=\"ql-indent-1\" data-list=\"bullet\">3 × Compression 23/64\" × 1-3/8\"<\/li><li class=\"ql-indent-1\" data-list=\"bullet\">3 × Extension 13/64\" × 13/16\"<\/li><li data-list=\"bullet\">M2.5 Heat-Set Inserts <a href=\"https://geni.us/BMZYH\" rel=\"nofollow noopener noreferrer\">McMasterCarr<\/a><\/li><li class=\"ql-indent-1\" data-list=\"bullet\">24 × 3.4 mm<\/li><li data-list=\"bullet\">M2.5 Socket Head Screws <a href=\"https://geni.us/S0KvnqZ\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li class=\"ql-indent-1\" data-list=\"bullet\">10 × 3mm<\/li><li class=\"ql-indent-1\" data-list=\"bullet\">3 × 5mm<\/li><li class=\"ql-indent-1\" data-list=\"bullet\">7 × 8mm<\/li><li class=\"ql-indent-1\" data-list=\"bullet\">4 × 12mm<\/li><\/ol><h3><br><\/h3><h3>3D printing<\/h3><ol><li data-list=\"bullet\">PLA filament <a href=\"https://geni.us/ZrJI\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">0.177cal Steel BB's <a href=\"https://geni.us/JiVA1q\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><\/ol><h3><br><\/h3><h3>Finishing (optional)<\/h3><ol><li data-list=\"bullet\">Assorted Grits Sandpaper <a href=\"https://geni.us/BDcZV\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Glazing and Spot Putty <a href=\"https://geni.us/YBADAp0\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Filler Primer <a href=\"https://geni.us/V4oHR\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Spray Paint <a href=\"https://geni.us/tmZSy\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">\u200eFlat Matte Clear Coat <a href=\"https://geni.us/cJA2B\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><\/ol><h3><br><\/h3><h3>Tools<\/h3><ol><li data-list=\"bullet\">3D Printer <a href=\"https://geni.us/UKTApo\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Soldering Station/Iron. <a href=\"https://geni.us/16zcw5\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Helping hands <a href=\"https://geni.us/qmbA3W\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Precision Screwdriver Set <a href=\"https://geni.us/pE8dvKd\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Wire stripper <a href=\"https://geni.us/ujTOmu\" rel=\"nofollow noopener noreferrer\">Amazon<\/a><\/li><li data-list=\"bullet\">Sanding block<\/li><li data-list=\"bullet\">Flux, Solder<\/li><li data-list=\"bullet\">Hook up wire<\/li><li data-list=\"bullet\">Flush cutters<\/li><li data-list=\"bullet\">Hobby knife<\/li><li data-list=\"bullet\">Tweezers and pliers<\/li><\/ol><p><br><\/p><p><em>Affiliate links may be included in the parts list. I may receive a small commission at no additional cost to you.<\/em><\/p>",
+    "coverImage": {
+        "image": false,
+        "embedType": "NONE",
+        "name": "F92FKOWLJBFX948.webp",
+        "modifiedDate": "2023-06-25 12:56:13.0",
+        "downloadUrl": "https://content.instructables.com/FZ5/QVAP/LJBFX94D/FZ5QVAPLJBFX94D.webp",
+        "id": "FZ5QVAPLJBFX94D"
+    },
+    "maxStepsAllowed": 151,
+    "id": "EXZ3F8QLIYKZ35Q",
+    "editVersion": 1683,
+    "homePageFeaturedDate": "2023-06-28 11:36:43.0",
+    "views": 322066,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "randofo",
+    "comments": 459,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FNO/IHH7/LHKKKB7J/FNOIHH7LHKKKB7J.jpg",
+        "urlString": "magnets23",
+        "bannerUrl": "https://content.instructables.com/FNO/IHH7/LHKKKB7J/FNOIHH7LHKKKB7J.jpg",
+        "bannerFileId": "FNOIHH7LHKKKB7J",
+        "title": "Magnets Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 20,
+        "bannerUrlLarge": "https://content.instructables.com/FNO/IHH7/LHKKKB7J/FNOIHH7LHKKKB7J.jpg",
+        "prizeLevel": "Grand Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/FNO/IHH7/LHKKKB7J/FNOIHH7LHKKKB7J.jpg",
+        "hasAppleProducts": false,
+        "id": "VYHTNQ9LHKKKB83",
+        "state": "closed",
+        "deadline": "2023-07-10 23:59:00",
+        "startDate": "2023-05-15 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {
+            "title": "Links",
+            "url": "https://linktr.ee/salimbenbouz"
+        },
+        "downloadUrl": "https://content.instructables.com/FAN/XBMH/LRW31BME/FANXBMHLRW31BME.jpg",
+        "about": "Designer and Maker of things 👾 Electronics and 3D printing Tinkerer",
+        "socialHandles": [
+            {
+                "handle": "@salimbenbouz",
+                "title": "YouTube"
+            },
+            {
+                "handle": "salimbenbouz",
+                "title": "Twitter"
+            },
+            {
+                "handle": "salimbenbouz",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MPV1YAZL7VX4B5P",
+        "screenName": "salimbenbouz",
+        "isAdmin": false,
+        "followersCount": 621,
+        "recent": [
+            {
+                "urlString": "Air-Quality-Monitor-3",
+                "downloadUrl": "https://content.instructables.com/F0V/4REF/MX82PIPJ/F0V4REFMX82PIPJ.jpg",
+                "title": "Air Quality Monitor"
+            },
+            {
+                "urlString": "CAD-Mouse-MK2-a-6DoF-Space-Mouse-Using-Magnets",
+                "downloadUrl": "https://content.instructables.com/FT7/IDYY/MO3IQQU6/FT7IDYYMO3IQQU6.jpg",
+                "title": "CAD Mouse MK2, a 6DoF Space Mouse Using Magnets"
+            },
+            {
+                "urlString": "ESPHome-Fingerprint-Keypad",
+                "downloadUrl": "https://content.instructables.com/FNT/XL9P/MDRNGN1A/FNTXL9PMDRNGN1A.png",
+                "title": "ESPHome Fingerprint Keypad"
+            },
+            {
+                "urlString": "3D-Printed-Home-Server-6-Bay-ZimaBoard-NAS",
+                "downloadUrl": "https://content.instructables.com/F0A/V2MI/MATO258G/F0AV2MIMATO258G.jpg",
+                "title": "3D Printed Home Server \u2013 6 Bay ZimaBoard NAS"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 173,
+            "files": [
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/iHBgNGnTiK4?feature=oembed\" title=\"I Made my own Space Mouse for Fusion 360 using Magnets (DIY)\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FMK/VASB/LJBFXBCA/FMKVASBLJBFXBCA.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Salim Benbouziyane",
+                    "embedType": "VIDEO",
+                    "name": "I Made my own Space Mouse for Fusion 360 using Magnets (DIY)",
+                    "modifiedDate": "2023-06-25 17:54:11.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FMKVASBLJBFXBCA",
+                    "embedResourceUrl": "https://youtu.be/iHBgNGnTiK4",
+                    "embedHost": "YouTube",
+                    "height": 360
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Spacemouse_side.jpg",
+                    "modifiedDate": "2023-06-25 19:25:16.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEO/1GDZ/LJBFXBJ9/FEO1GDZLJBFXBJ9.jpg",
+                    "imageNotes": [],
+                    "id": "FEO1GDZLJBFXBJ9",
+                    "height": 1463
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_6302.jpg",
+                    "modifiedDate": "2023-06-25 17:55:51.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8J/VKS0/LJBFXBCW/F8JVKS0LJBFXBCW.jpg",
+                    "imageNotes": [],
+                    "id": "F8JVKS0LJBFXBCW",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/",
+            "id": "SUNSR11LIYKZ367",
+            "title": "DIY Space Mouse for Fusion 360 Using Magnets",
+            "body": "<h3>UPDATE ⚠️ I've made a new iteration of this project. Check out the new Instructable →<\/h3><h3><a href=\"https://www.instructables.com/CAD-Mouse-MK2-a-6DoF-Space-Mouse-Using-Magnets/\" rel=\"noopener noreferrer\">CAD Mouse MK2: A 6DoF Space Mouse Using Magnets<\/a><\/h3><p><br><\/p><p>This project originated from my curiosity about CAD input devices. I realized that I was struggling to remember navigation combos in Fusion 360 whenever I switched workstations. Having never used a Space mouse before, I decided to explore the possibility of creating a similar device using only the parts I already had on hand.<\/p><p>To make the 3-axis joystick, I used a low-resolution magnetometer and neodymium magnets mounted on a spring system directly inspired form the real 3D connexion Space Mouse. Currently, the device emulates the mouse and keyboard to execute the orbit and pan functions within Fusion 360. There are also two shortcut buttons \u2014 one for the home view and another for fitting to the screen.<\/p><p>To address the lack of a native option to assign a keyboard shortcut for views in Fusion 360, we will go over a workaround that involves a custom python add-in.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 13,
+            "files": [{
+                "image": true,
+                "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/iHBgNGnTiK4?feature=oembed\" title=\"I Made my own Space Mouse for Fusion 360 using Magnets (DIY)\" width=\"1024\"><\/iframe>",
+                "downloadUrl": "https://content.instructables.com/FCO/37V4/LJCVD5PC/FCO37V4LJCVD5PC.jpg",
+                "imageNotes": [],
+                "embedAuthor": "Salim Benbouziyane",
+                "embedType": "VIDEO",
+                "name": "I Made my own Space Mouse for Fusion 360 using Magnets (DIY)",
+                "modifiedDate": "2023-06-26 14:05:17.0",
+                "width": 480,
+                "mosaic": false,
+                "id": "FCO37V4LJCVD5PC",
+                "embedResourceUrl": "https://youtu.be/iHBgNGnTiK4",
+                "embedHost": "YouTube",
+                "height": 360
+            }],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step1/Watch-the-Build-Video/",
+            "id": "SPJ9DMILIYKZ368",
+            "title": "Watch the Build Video",
+            "body": "<p>The video will give you an overview of the design and build process.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step1/Watch-the-Build-Video/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 142,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://ocrism.autodesk360.com/shares/public/SH512d4QTec90decfa6e823283441d95235b\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Space Mouse _1",
+                    "modifiedDate": "2023-06-28 17:25:45.0",
+                    "id": "FUMW7HYLJFQ8UQ6",
+                    "embedResourceUrl": "https://a360.co/3CR37TL",
+                    "embedHost": "Fusion 360"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F1J/FXGT/LJEASBWK/forge-derivs/bb1dca371/Base_bottom.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Base_bottom.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-27 13:03:13.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLC/0KHD/LJEASBYQ/FLC0KHDLJEASBYQ.png",
+                        "imageNotes": [],
+                        "id": "FLC0KHDLJEASBYQ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Base_bottom.stl",
+                    "modifiedDate": "2023-06-27 13:01:26.0",
+                    "downloadUrl": "https://content.instructables.com/F1J/FXGT/LJEASBWK/F1JFXGTLJEASBWK.stl",
+                    "id": "F1JFXGTLJEASBWK",
+                    "embedResourceUrl": "https://content.instructables.com/F1J/FXGT/LJEASBWK/F1JFXGTLJEASBWK.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FKB/GZCS/LJCVD5XJ/forge-derivs/f89cf1711/Base_middle_plate.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Base_middle_plate.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FH0/SXAK/LJCVD0DQ/FH0SXAKLJCVD0DQ.png",
+                        "imageNotes": [],
+                        "id": "FH0SXAKLJCVD0DQ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Base_middle_plate.stl",
+                    "modifiedDate": "2023-06-26 15:09:05.0",
+                    "downloadUrl": "https://content.instructables.com/FKB/GZCS/LJCVD5XJ/FKBGZCSLJCVD5XJ.stl",
+                    "id": "FKBGZCSLJCVD5XJ",
+                    "embedResourceUrl": "https://content.instructables.com/FKB/GZCS/LJCVD5XJ/FKBGZCSLJCVD5XJ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FKA/31VR/LJCVD5XK/forge-derivs/f743a95f1/Base_top.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Base_top.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:42.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FC3/JG9V/LJCVD5Y5/FC3JG9VLJCVD5Y5.png",
+                        "imageNotes": [],
+                        "id": "FC3JG9VLJCVD5Y5",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Base_top.stl",
+                    "modifiedDate": "2023-06-26 15:09:06.0",
+                    "downloadUrl": "https://content.instructables.com/FKA/31VR/LJCVD5XK/FKA31VRLJCVD5XK.stl",
+                    "id": "FKA31VRLJCVD5XK",
+                    "embedResourceUrl": "https://content.instructables.com/FKA/31VR/LJCVD5XK/FKA31VRLJCVD5XK.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FMT/QSHX/LJCVD5XL/forge-derivs/dee1dec21/Buttons.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Buttons.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F3G/ZZMG/LJCVEPME/F3GZZMGLJCVEPME.png",
+                        "imageNotes": [],
+                        "id": "F3GZZMGLJCVEPME",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Buttons.stl",
+                    "modifiedDate": "2023-06-26 15:09:06.0",
+                    "downloadUrl": "https://content.instructables.com/FMT/QSHX/LJCVD5XL/FMTQSHXLJCVD5XL.stl",
+                    "id": "FMTQSHXLJCVD5XL",
+                    "embedResourceUrl": "https://content.instructables.com/FMT/QSHX/LJCVD5XL/FMTQSHXLJCVD5XL.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FO4/KXAW/LJCVD5XM/forge-derivs/6b9ba46b1/Knob.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Knob.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FKT/06G3/LJCVD78A/FKT06G3LJCVD78A.png",
+                        "imageNotes": [],
+                        "id": "FKT06G3LJCVD78A",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Knob.stl",
+                    "modifiedDate": "2023-06-26 15:09:06.0",
+                    "downloadUrl": "https://content.instructables.com/FO4/KXAW/LJCVD5XM/FO4KXAWLJCVD5XM.stl",
+                    "id": "FO4KXAWLJCVD5XM",
+                    "embedResourceUrl": "https://content.instructables.com/FO4/KXAW/LJCVD5XM/FO4KXAWLJCVD5XM.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTN/7C09/LJCVD5XN/forge-derivs/66cb65291/Stem_bottom.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stem_bottom.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F1R/DEVM/LJCVEWIW/F1RDEVMLJCVEWIW.png",
+                        "imageNotes": [],
+                        "id": "F1RDEVMLJCVEWIW",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stem_bottom.stl",
+                    "modifiedDate": "2023-06-26 15:09:07.0",
+                    "downloadUrl": "https://content.instructables.com/FTN/7C09/LJCVD5XN/FTN7C09LJCVD5XN.stl",
+                    "id": "FTN7C09LJCVD5XN",
+                    "embedResourceUrl": "https://content.instructables.com/FTN/7C09/LJCVD5XN/FTN7C09LJCVD5XN.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0V/NSEB/LJCVD5XO/forge-derivs/bcc8df381/Stem_middle.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stem_middle.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FK2/VCWL/LJCVEWIX/FK2VCWLLJCVEWIX.png",
+                        "imageNotes": [],
+                        "id": "FK2VCWLLJCVEWIX",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stem_middle.stl",
+                    "modifiedDate": "2023-06-26 15:09:07.0",
+                    "downloadUrl": "https://content.instructables.com/F0V/NSEB/LJCVD5XO/F0VNSEBLJCVD5XO.stl",
+                    "id": "F0VNSEBLJCVD5XO",
+                    "embedResourceUrl": "https://content.instructables.com/F0V/NSEB/LJCVD5XO/F0VNSEBLJCVD5XO.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F32/PBBO/LJCVD5XP/forge-derivs/043b810b1/Stem_top.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stem_top.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-06-26 15:09:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FIN/KFR7/LJCVEWIY/FINKFR7LJCVEWIY.png",
+                        "imageNotes": [],
+                        "id": "FINKFR7LJCVEWIY",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stem_top.stl",
+                    "modifiedDate": "2023-06-26 15:09:07.0",
+                    "downloadUrl": "https://content.instructables.com/F32/PBBO/LJCVD5XP/F32PBBOLJCVD5XP.stl",
+                    "id": "F32PBBOLJCVD5XP",
+                    "embedResourceUrl": "https://content.instructables.com/F32/PBBO/LJCVD5XP/F32PBBOLJCVD5XP.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_2_01.jpg",
+                    "modifiedDate": "2023-06-26 15:20:50.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVA/AM5W/LJCVD6CL/FVAAM5WLJCVD6CL.jpg",
+                    "imageNotes": [],
+                    "id": "FVAAM5WLJCVD6CL",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_2_02.png",
+                    "modifiedDate": "2023-06-26 17:30:25.0",
+                    "width": 1186,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRE/S7N9/LJCVD8NQ/FRES7N9LJCVD8NQ.png",
+                    "imageNotes": [],
+                    "id": "FRES7N9LJCVD8NQ",
+                    "height": 833
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_2_03.jpg",
+                    "modifiedDate": "2023-06-26 17:31:18.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQN/QEKU/LJCVD8OB/FQNQEKULJCVD8OB.jpg",
+                    "imageNotes": [],
+                    "id": "FQNQEKULJCVD8OB",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step2/3D-Printing/",
+            "id": "SA9JYVDLJCVD6CM",
+            "title": "3D Printing",
+            "body": "<p>You can grab the included STLs in the page or from <a href=\"https://github.com/sb-ocr/diy-spacemouse\" rel=\"nofollow noopener noreferrer\">Github<\/a><\/p><p>⚠️&nbsp;<strong>Few things to keep in mind before printing<\/strong><\/p><ul> <li>I have designed the holes and fit of the pieces to accommodate tolerances from my 3D printing setup. You might want to verify the heated inserts holes and the fit, particularly between the <strong><em>Base_top.stl<\/em><\/strong> and the <strong><em>Base_bottom.stl<\/em><\/strong> before proceeding.<\/li> <li>For the <strong><em>Base_bottom.stl<\/em><\/strong>, I printed it using a 5% grid infill with 3-4 wall counts. Around layer 64, I paused the print to pack in the steel BB's and add some weight. This step is essential to counteract the tension from the springs prevent the the device from sliding around.<\/li> <li>I suggest to go for 100% infill solid parts from the knob and the three stem parts.<\/li> <li>I included 1 model for the buttons but you obviously need to print it twice.<\/li><\/ul>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step2/3D-Printing/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 21,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_3_01.jpg",
+                    "modifiedDate": "2023-06-26 17:36:34.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FO8/L47F/LJCVD905/FO8L47FLJCVD905.jpg",
+                    "imageNotes": [],
+                    "id": "FO8L47FLJCVD905",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_3_02.jpg",
+                    "modifiedDate": "2023-06-26 17:36:36.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJC/6XPG/LJCVD90A/FJC6XPGLJCVD90A.jpg",
+                    "imageNotes": [],
+                    "id": "FJC6XPGLJCVD90A",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_3_03.jpg",
+                    "modifiedDate": "2023-06-26 17:36:38.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDJ/8GS0/LJCVD90B/FDJ8GS0LJCVD90B.jpg",
+                    "imageNotes": [],
+                    "id": "FDJ8GS0LJCVD90B",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step3/Finishing-optional/",
+            "id": "SMHFP3QLJCVD6CX",
+            "title": "Finishing (optional)",
+            "body": "<p>If you are not familiar with post-processing techniques for FDM prints, I have some instructions in this <a href=\"https://www.instructables.com/Making-a-Retro-Inspired-Raspberry-Pi-Enclosure-por/#step3\" rel=\"noopener noreferrer\">project<\/a> to guide you.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step3/Finishing-optional/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 51,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_4_01.jpg",
+                    "modifiedDate": "2023-06-26 17:46:59.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F28/P7S7/LJCVD9D4/F28P7S7LJCVD9D4.jpg",
+                    "imageNotes": [],
+                    "id": "F28P7S7LJCVD9D4",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_4_02.jpg",
+                    "modifiedDate": "2023-06-26 17:47:02.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F48/DOEO/LJCVD9D5/F48DOEOLJCVD9D5.jpg",
+                    "imageNotes": [],
+                    "id": "F48DOEOLJCVD9D5",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_4_03.jpg",
+                    "modifiedDate": "2023-06-26 17:47:04.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQN/ETPA/LJCVD9D6/FQNETPALJCVD9D6.jpg",
+                    "imageNotes": [],
+                    "id": "FQNETPALJCVD9D6",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step4/Heated-Inserts/",
+            "id": "S9BCICULJCVD6CY",
+            "title": "Heated Inserts",
+            "body": "<p>Once the clear coat has had ample time to dry, I proceeded to install the heated inserts into the designated 24 holes.<\/p><p>Although it may seem excessive for most cases, I prefer incorporating them into my 3D prints. I would rather do this then deal with stripped threads after few adjustments.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step4/Heated-Inserts/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 53,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_5_1_001.jpg",
+                    "modifiedDate": "2023-06-26 18:16:52.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUE/KAV3/LJCVDC17/FUEKAV3LJCVDC17.jpg",
+                    "imageNotes": [],
+                    "id": "FUEKAV3LJCVDC17",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_5_1_002.jpg",
+                    "modifiedDate": "2023-06-26 18:16:54.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW4/29CK/LJCVDC18/FW429CKLJCVDC18.jpg",
+                    "imageNotes": [],
+                    "id": "FW429CKLJCVDC18",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step5/Assembly-1/",
+            "id": "SORQ2UTLJCVDAFT",
+            "title": "Assembly _1",
+            "body": "<p>Following that, I proceeded to install six mini round magnets (6x2mm) into the designated slot on <strong><em>Stem_top.stl<\/em><\/strong>.<\/p><p>Please note that depending on the tolerances of your 3D printer and the magnet manufacturer, you may need to apply some glue to secure them in place. In my case, I was able friction fit them.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step5/Assembly-1/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 109,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_6_2_03.gif",
+                    "modifiedDate": "2023-06-26 18:45:54.0",
+                    "width": 1280,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPQ/V7ZO/LJCVDF1P/FPQV7ZOLJCVDF1P.gif",
+                    "imageNotes": [],
+                    "id": "FPQV7ZOLJCVDF1P",
+                    "height": 720
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_6_2_01.jpg",
+                    "modifiedDate": "2023-06-26 18:45:50.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLK/H7JJ/LJCVDF1D/FLKH7JJLJCVDF1D.jpg",
+                    "imageNotes": [],
+                    "id": "FLKH7JJLJCVDF1D",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_6_2_02.jpg",
+                    "modifiedDate": "2023-06-26 18:45:52.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFS/Z4OG/LJCVDF1E/FFSZ4OGLJCVDF1E.jpg",
+                    "imageNotes": [],
+                    "id": "FFSZ4OGLJCVDF1E",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_6_2_04.jpg",
+                    "modifiedDate": "2023-06-26 18:47:51.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFA/81FQ/LJCVDF7Q/FFA81FQLJCVDF7Q.jpg",
+                    "imageNotes": [],
+                    "id": "FFA81FQLJCVDF7Q",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step6/Assembly-2/",
+            "id": "SLKNIEGLJCVDC5L",
+            "title": "Assembly _2",
+            "body": "<p>Now, we can assemble the spring mechanism and attach it to the knob from the inside.<\/p><p>Begin by inserting the 3 compression springs into the appropriate holes on both <strong><em>Stem_top.stl<\/em><\/strong> and <strong><em>Stem_middle.stl<\/em><\/strong>. With both pieces compressed together, securely hold them in place while fastening the extension springs to the three sides using 6 x 3mm M2.5 socket head screws.<\/p><p>Once this step is complete, you can insert the entire contraption inside the knob and secure it from the inside using 3 x 5mm M2.5 screws. The <strong><em>Stem_middle.stl<\/em><\/strong> features three larger holes, allowing you to pass through the springs and screw in the entire thing to the knob from inside.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step6/Assembly-2/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 88,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_7_1_002.jpg",
+                    "modifiedDate": "2023-06-26 19:09:58.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOH/BN6B/LJCVDH9I/FOHBN6BLJCVDH9I.jpg",
+                    "imageNotes": [],
+                    "id": "FOHBN6BLJCVDH9I",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_9_3.jpg",
+                    "modifiedDate": "2023-06-27 14:31:30.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9X/9KHT/LJEASDQU/F9X9KHTLJEASDQU.jpg",
+                    "imageNotes": [],
+                    "id": "F9X9KHTLJEASDQU",
+                    "height": 1080
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "diy-spacemouse _wiring diagram.pdf",
+                    "modifiedDate": "2023-06-27 14:29:47.0",
+                    "downloadUrl": "https://content.instructables.com/FB7/8RZN/LJEASDKA/FB78RZNLJEASDKA.pdf",
+                    "id": "FB78RZNLJEASDKA"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_7_1_04.png",
+                    "modifiedDate": "2023-06-27 14:59:09.0",
+                    "width": 1870,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCV/EXYN/LJEASEZ7/FCVEXYNLJEASEZ7.png",
+                    "imageNotes": [],
+                    "id": "FCVEXYNLJEASEZ7",
+                    "height": 1380
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_7_1_03.jpg",
+                    "modifiedDate": "2023-06-27 14:52:06.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1Q/VN1U/LJEASE56/F1QVN1ULJEASE56.jpg",
+                    "imageNotes": [],
+                    "id": "F1QVN1ULJEASE56",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step7/Wiring-1/",
+            "id": "STCNSTYLJCVDHAY",
+            "title": "Wiring _1",
+            "body": "<p>I did not plan on this initially. However, it seemed to be a great opportunity to incorporate some LEDs for added visual interest.<\/p><p>I carefully glued and wired 3 Adafruit LED Sequins onto the sides of <strong><em>Stem_bottom.stl<\/em><\/strong>. I took care to ensure that they did not interfere with the four screws or the lip protruding from <strong><em>Base_bottom.stl<\/em><\/strong>, allowing for proper clearance.<\/p><p>Next, I plugged the Magnetometer and secured over it <strong><em>Stem_bottom.stl <\/em><\/strong>to the inside of the knob using 4 x 8mm M2.5 screws.<\/p><p><strong>⚠️ Check the wiring diagram<\/strong><\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step7/Wiring-1/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 95,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_8_05.jpg",
+                    "modifiedDate": "2023-06-27 12:18:00.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9Z/F6WT/LJEAS9IG/F9ZF6WTLJEAS9IG.jpg",
+                    "imageNotes": [],
+                    "id": "F9ZF6WTLJEAS9IG",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_8_06.png",
+                    "modifiedDate": "2023-06-27 12:23:17.0",
+                    "width": 1814,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI0/V4WG/LJEAS9MV/FI0V4WGLJEAS9MV.png",
+                    "imageNotes": [],
+                    "id": "FI0V4WGLJEAS9MV",
+                    "height": 1198
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_8_02.jpg",
+                    "modifiedDate": "2023-06-27 12:00:51.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTU/XM5M/LJEAS89Q/FTUXM5MLJEAS89Q.jpg",
+                    "imageNotes": [],
+                    "id": "FTUXM5MLJEAS89Q",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_8_03.jpg",
+                    "modifiedDate": "2023-06-27 12:00:53.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F24/RJJ7/LJEAS89R/F24RJJ7LJEAS89R.jpg",
+                    "imageNotes": [],
+                    "id": "F24RJJ7LJEAS89R",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_8_04.jpg",
+                    "modifiedDate": "2023-06-27 12:00:56.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMI/C02N/LJEAS89S/FMIC02NLJEAS89S.jpg",
+                    "imageNotes": [],
+                    "id": "FMIC02NLJEAS89S",
+                    "height": 1080
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "diy-spacemouse _wiring diagram.pdf",
+                    "modifiedDate": "2023-06-27 14:30:23.0",
+                    "downloadUrl": "https://content.instructables.com/F75/8V5M/LJEASDNJ/F758V5MLJEASDNJ.pdf",
+                    "id": "F758V5MLJEASDNJ"
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step8/Wiring-2/",
+            "id": "S31G4CDLJEAS84G",
+            "title": "Wiring _2",
+            "body": "<p>I soldered wires to both switches and carefully measured the length of the shared wire (ground) that needs to fit into the channel around the opening in the middle. Then, I placed the two printed buttons with the thicker part facing up into the slots, followed by the switch it self. Once that was completed, I positioned the <strong><em>Base_middle_plate.stl<\/em><\/strong> and guided the remaining 5 wires (3 from the buttons and 2 from the leds) through the opening from inside. Finally, I secured plate using four 4 x 3mm M2.5 screws.<\/p><p><strong>⚠️ Check the wiring diagram<\/strong><\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step8/Wiring-2/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 63,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_9_3_02.jpg",
+                    "modifiedDate": "2023-06-27 14:36:30.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI1/ASLM/LJEASDUU/FI1ASLMLJEASDUU.jpg",
+                    "imageNotes": [],
+                    "id": "FI1ASLMLJEASDUU",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_9_3_03.png",
+                    "modifiedDate": "2023-06-27 14:49:20.0",
+                    "width": 2000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F06/RS43/LJEASE1P/F06RS43LJEASE1P.png",
+                    "imageNotes": [],
+                    "id": "F06RS43LJEASE1P",
+                    "height": 1450
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "diy-spacemouse _wiring diagram.pdf",
+                    "modifiedDate": "2023-06-27 14:31:43.0",
+                    "downloadUrl": "https://content.instructables.com/FFW/55C9/LJEASDRY/FFW55C9LJEASDRY.pdf",
+                    "id": "FFW55C9LJEASDRY"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_9_3_04.jpg",
+                    "modifiedDate": "2023-06-27 15:03:55.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTE/U0DU/LJEASFC8/FTEU0DULJEASFC8.jpg",
+                    "imageNotes": [],
+                    "id": "FTEU0DULJEASFC8",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_9_05.jpg",
+                    "modifiedDate": "2023-06-27 15:03:57.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMR/IAKZ/LJEASFC9/FMRIAKZLJEASFC9.jpg",
+                    "imageNotes": [],
+                    "id": "FMRIAKZLJEASFC9",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step9/Wiring-3/",
+            "id": "SB31OHQLJEASDYK",
+            "title": "Wiring _3",
+            "body": "<p>Now, we can complete the wiring by soldering the remaining five wires to the RP2040 on the bottom side, ensuring they are placed as far away from the edges as possible (please refer to the image). After soldering the wires, we can neatly tuck the slack into the opening below, aligning the RP2040 snugly in its designated slot.<\/p><p><strong>⚠️ Check the wiring diagram<\/strong><\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step9/Wiring-3/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 61,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_10_01.jpg",
+                    "modifiedDate": "2023-06-27 15:13:14.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6N/8G7L/LJEASHEG/F6N8G7LLJEASHEG.jpg",
+                    "imageNotes": [],
+                    "id": "F6N8G7LLJEASHEG",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_10_02.jpg",
+                    "modifiedDate": "2023-06-27 15:13:16.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSH/B6PE/LJEASHEH/FSHB6PELJEASHEH.jpg",
+                    "imageNotes": [],
+                    "id": "FSHB6PELJEASHEH",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_10_03.jpg",
+                    "modifiedDate": "2023-06-27 15:13:18.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQ9/DZHV/LJEASHEI/FQ9DZHVLJEASHEI.jpg",
+                    "imageNotes": [],
+                    "id": "FQ9DZHVLJEASHEI",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step10/Assembly-3/",
+            "id": "SKPD6RGLJEASHAT",
+            "title": "Assembly _3",
+            "body": "<p>The assembly was finalized by positioning the <strong><em>Base_bottom.stl<\/em><\/strong> and securely attaching it to the stem using 3 x 8mm M2.5 screws then to the rest of the body using 4 x 12mm M2.5 screws.<\/p><p>To enhance stability, I affixed 4 rubber feet to the bottom.<\/p><p>Now, we can proceed to upload the code and conduct a test run of the device.<\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step10/Assembly-3/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 334,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "STEP_11.jpg",
+                "modifiedDate": "2023-06-28 07:16:57.0",
+                "width": 1920,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/F23/HPSI/LJFQ8OYX/F23HPSILJFQ8OYX.jpg",
+                "imageNotes": [],
+                "id": "F23HPSILJFQ8OYX",
+                "height": 1080
+            }],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step11/Code-1/",
+            "id": "SMDXHBVLJEASJAQ",
+            "title": "Code _1",
+            "body": "<p>First thing is to get the Adafruit QT Py RP2040 working in the Arduino IDE. You can follow <a href=\"https://learn.adafruit.com/adafruit-qt-py-2040/arduino-ide-setup\" rel=\"nofollow noopener noreferrer\">this guide<\/a> if you never done this before.<\/p><p>Once the board is working properly you can open the Arduino sketch located <a href=\"https://github.com/sb-ocr/diy-spacemouse/blob/main/Code/diy-spacemouse.ino\" rel=\"nofollow noopener noreferrer\">here<\/a> and install the required libraries in your environment.<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">#include &lt;TinyUSB_Mouse_and_Keyboard.h&gt;<br>#include &lt;OneButton.h&gt;<br>#include &lt;Tlv493d.h&gt;<br>#include &lt;SimpleKalmanFilter.h&gt;<br><\/pre><p><br><\/p><p>In order for the sketch to compile you will also need to change the USB stack to from Arduino to <strong><u>TinyUSB<\/u><\/strong>. You can read more on how to do that <a href=\"https://learn.adafruit.com/mouse-and-keyboard-control-using-tinyusb-and-ble/tinyusb-mouse-and-keyboard-usage\" rel=\"nofollow noopener noreferrer\">here<\/a>.<\/p><p>Once the board flashed successfully you can unplug, open the serial console and plug it back in.<\/p><p>By default the code prints out to the console x,y,z after initialization.<\/p><p>You can test the knob to see if it moves the mouse cursor and if it's in the right orientation. Incase it's reversed you can invert the values in the code if you don't want to open it and flip the sensor.<\/p><p>Depending on how centred the knob in your build and how the everything fits together, you might need to adjust the <strong>magRange<\/strong> and <strong>sensitivity<\/strong> values. You can move the knob to the extremities take a look at the x and y values printed on serial console and adjust the ceiling value for <strong>magRange.<\/strong><\/p><p>The \"dead zone\" or center position is represented by <strong>xyThreshold<\/strong> you can adjust this for tighter tolerances to your preference.<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">int calSamples = 300;<br>int sensivity = 8;<br>int magRange = 3;<br>int outRange = 127;&nbsp;&nbsp;&nbsp;// Max allowed in HID report<br>float xyThreshold = 0.4; // Center threshold<br><\/pre><p><br><\/p><p>The shortcut buttons are sent from these 2 functions. You can define new combos if you like using this <a href=\"https://www.arduino.cc/reference/en/language/functions/usb/keyboard/keyboardmodifiers/\" rel=\"nofollow noopener noreferrer\">reference<\/a>.<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">// go to home view in Fusion 360 by pressing&nbsp;(CMD + SHIFT + H) shortcut assigned to the custom Add-in command<br>void goHome()<br>{<br>&nbsp;Keyboard.press(KEY_LEFT_GUI);<br>&nbsp;Keyboard.press(KEY_LEFT_SHIFT);<br>&nbsp;Keyboard.write('h');<br><br>&nbsp;delay(10);<br>&nbsp;Keyboard.releaseAll();<br>&nbsp;Serial.println(\"pressed home\");<br>}<br><br>// fit to view by pressing the middle mouse button twice<br>void fitToScreen()<br>{<br>&nbsp;Mouse.press(MOUSE_MIDDLE);<br>&nbsp;Mouse.release(MOUSE_MIDDLE);<br>&nbsp;Mouse.press(MOUSE_MIDDLE);<br>&nbsp;Mouse.release(MOUSE_MIDDLE);<br><br>&nbsp;Serial.println(\"pressed fit\");<br>}<br><\/pre>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step11/Code-1/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 100,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_121.png",
+                    "modifiedDate": "2023-06-28 07:59:22.0",
+                    "width": 1768,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ5/6OQJ/LJFQ8T3C/FJ56OQJLJFQ8T3C.png",
+                    "imageNotes": [],
+                    "id": "FJ56OQJLJFQ8T3C",
+                    "height": 966
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_122.png",
+                    "modifiedDate": "2023-06-28 07:59:25.0",
+                    "width": 1336,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2S/27P7/LJFQ8T3D/F2S27P7LJFQ8T3D.png",
+                    "imageNotes": [{
+                        "top": 0.23339945987265956,
+                        "left": 0.280714449211049,
+                        "author": "salimbenbouz",
+                        "width": 0.03458121358900711,
+                        "noteID": "NZ2DGT4LJFQ8THG",
+                        "text": "Open the Add-Ins folder from here.",
+                        "height": 0.04191763293990336
+                    }],
+                    "id": "F2S27P7LJFQ8T3D",
+                    "height": 980
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_123.png",
+                    "modifiedDate": "2023-06-28 07:59:26.0",
+                    "width": 1738,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZR/N5BE/LJFQ8T3E/FZRN5BELJFQ8T3E.png",
+                    "imageNotes": [{
+                        "top": 0.23449768471914637,
+                        "left": 0.4665705884908967,
+                        "author": "salimbenbouz",
+                        "width": 0.24636810011442475,
+                        "noteID": "NW6KTT6LJFQ8THJ",
+                        "text": "Copy the folder Send home to that location and click open",
+                        "height": 0.04372058712502517
+                    }],
+                    "id": "FZRN5BELJFQ8T3E",
+                    "height": 1250
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_124.png",
+                    "modifiedDate": "2023-06-28 07:59:28.0",
+                    "width": 1260,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7G/VRCQ/LJFQ8T3F/F7GVRCQLJFQ8T3F.png",
+                    "imageNotes": [{
+                        "top": 0.837567948459835,
+                        "left": 0.49604449938195305,
+                        "author": "salimbenbouz",
+                        "width": 0.1941249181996655,
+                        "noteID": "NBUSM1KLJFQ8THK",
+                        "text": "Make sure Run on Startup is active and click Run.",
+                        "height": 0.06622253749748339
+                    }],
+                    "id": "F7GVRCQLJFQ8T3F",
+                    "height": 910
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_125.png",
+                    "modifiedDate": "2023-06-28 07:59:30.0",
+                    "width": 1618,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7X/AQR2/LJFQ8T3G/F7XAQR2LJFQ8T3G.png",
+                    "imageNotes": [{
+                        "top": 0.3809528827763237,
+                        "left": 0.30889576236920135,
+                        "author": "salimbenbouz",
+                        "width": 0.27043621498762466,
+                        "noteID": "NXSPUF9LJFQ8THN",
+                        "text": "You should see a new Command appear in this tab.",
+                        "height": 0.09934709709079928
+                    }],
+                    "id": "F7XAQR2LJFQ8T3G",
+                    "height": 788
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_126.png",
+                    "modifiedDate": "2023-06-28 07:59:31.0",
+                    "width": 1614,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0T/2Q96/LJFQ8T3H/F0T2Q96LJFQ8T3H.png",
+                    "imageNotes": [{
+                        "top": 0.37584054761425406,
+                        "left": 0.5388537071663964,
+                        "author": "salimbenbouz",
+                        "width": 0.03304826560708272,
+                        "noteID": "NRDDD5LLJFQ8THR",
+                        "text": "click on this icon to assign a new keyboard shortcut to the home view",
+                        "height": 0.060359780803301795
+                    }],
+                    "id": "F0T2Q96LJFQ8T3H",
+                    "height": 828
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "STEP_127.png",
+                    "modifiedDate": "2023-06-28 07:59:33.0",
+                    "width": 1396,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHV/N0TF/LJFQ8T3I/FHVN0TFLJFQ8T3I.png",
+                    "imageNotes": [{
+                        "top": 0.2964912280701754,
+                        "left": 0.045839675859598854,
+                        "author": "salimbenbouz",
+                        "width": 0.3515950287652221,
+                        "noteID": "NHSS4J1LJFQ8THT",
+                        "text": "The shortcut defined in the Arduino sketch is (cmd+shift+h)",
+                        "height": 0.07162175764117325
+                    }],
+                    "id": "FHVN0TFLJFQ8T3I",
+                    "height": 570
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step12/Code-2/",
+            "id": "SUCJ39OLJFQ8T55",
+            "title": "Code _2",
+            "body": "<p>To get <strong><em>homeview<\/em><\/strong> shortcut working you'll need to install the custom Add-in for Fusion.<\/p><ol> <li>In the toolbar, go to UTILITIES &gt; Scripts and Add-Ins.<\/li> <li>Click on the Add-Ins tab. Under My Add-Ins click on the green plus sign and copy the <strong><em>Send home<\/em><\/strong> folder located <a href=\"https://github.com/sb-ocr/diy-spacemouse/tree/main/Code/Fusion360%20Add-in\" rel=\"nofollow noopener noreferrer\">here<\/a> to that location and click open.<\/li> <li>Make sure <strong><em>Run on Startup<\/em><\/strong> is active and click <strong><em>Run.<\/em><\/strong><\/li> <li>You should see a new command &gt; <strong><em>Send To Home View <\/em><\/strong>appear under Add-Ins.<\/li> <li>Click on the 3 dots icon &gt; Change Keyboard Shortcut...<\/li> <li>Assign the same keyboard shortcut sent by the button press from the device: <strong><em>cmd+shift+h<\/em><\/strong><\/li><\/ol>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step12/Code-2/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 60,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IG_AdobeExpress.gif",
+                    "modifiedDate": "2023-06-28 08:22:14.0",
+                    "width": 360,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHC/P3WS/LJFQ8W6E/FHCP3WSLJFQ8W6E.gif",
+                    "imageNotes": [],
+                    "id": "FHCP3WSLJFQ8W6E",
+                    "height": 360
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_6302.png",
+                    "modifiedDate": "2023-06-28 08:22:47.0",
+                    "width": 3845,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FT0/PANU/LJFQ8W89/FT0PANULJFQ8W89.png",
+                    "imageNotes": [],
+                    "id": "FT0PANULJFQ8W89",
+                    "height": 3845
+                }
+            ],
+            "showUrl": "/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step13/Done/",
+            "id": "S5OQB59LJFQ8W9Y",
+            "title": "Done",
+            "body": "<p class=\"ql-align-center\">Thank you for sticking around until the end!<\/p><p class=\"ql-align-center\">This was a lot of fun to make and I enjoyed the process. There is certainly a lot of improvements to be made. I'd love to hear your suggestions in the comments below.<\/p><p><br><\/p><p class=\"ql-align-center\">I have a lot of ideas and I plan on making more projects like these&nbsp;<a href=\"https://linktr.ee/salimbenbouz\" rel=\"nofollow noopener noreferrer\">Follow me<\/a>&nbsp;for more<\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/DIY-Space-Mouse-for-Fusion-360-Using-Magnets/step13/Done/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "sensors",
+            "title": "Sensors",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EXZ3F8QLIYKZ35Q",
+    "modifiedDate": "2026-06-29 08:07:05.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [{
+        "image": false,
+        "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://ocrism.autodesk360.com/shares/public/SH512d4QTec90decfa6e823283441d95235b\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+        "embedType": "RICH",
+        "name": "Space Mouse _1",
+        "modifiedDate": "2023-06-28 17:28:01.0",
+        "id": "FGLDMHCLJFQ8URU",
+        "embedResourceUrl": "https://a360.co/3CR37TL",
+        "embedHost": "Fusion 360"
+    }],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2023-06-28 11:36:24.0"
+}

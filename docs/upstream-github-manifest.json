@@ -1,0 +1,172 @@
+{
+ "kind": "github",
+ "repo": "sb-ocr/diy-spacemouse",
+ "commit": "202f05a19c7d95d8b3e034d9264fd0a5c162fc92",
+ "url": "https://github.com/sb-ocr/diy-spacemouse/tree/202f05a19c7d95d8b3e034d9264fd0a5c162fc92",
+ "mirror_dir": "source/upstream/github",
+ "license": "CC BY-NC-SA 4.0 (LICENSE file at commit)",
+ "files": [
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "bytes": 18,
+   "git_blob_sha": "51858600e5072e36d879c624ae84774a0875ee9d",
+   "sha256": "3d128a1779dea7750a90c22e61ea6cb468eb1219ffed2a6c141ee2ad973039dc"
+  },
+  {
+   "path": "BOM/Hardware _BOM.csv",
+   "mode": "100644",
+   "bytes": 484,
+   "git_blob_sha": "c8d003696cc2de5bc886d593d861f5d819415608",
+   "sha256": "193bc3ac348cf19f20db4fac8162922d44adb3016bba58d8053af6c5a3a085a7"
+  },
+  {
+   "path": "BOM/Parts _BOM.csv",
+   "mode": "100644",
+   "bytes": 448,
+   "git_blob_sha": "e5169a76e8c36c8b2ac46210fb25ce2c124b9e74",
+   "sha256": "cb5e681adab7828d3dfbdcbb66481cf6b6b9775440c99584a0b20b6ddb152035"
+  },
+  {
+   "path": "BOM/README.md",
+   "mode": "100644",
+   "bytes": 106,
+   "git_blob_sha": "4b7b678d66c58422ecbb37d387bcc82e79d8a2c7",
+   "sha256": "0c2f8159ffb19a919aa0f7e3e4d16f1c6c9b83083f3fb07cfac25896c1036eae"
+  },
+  {
+   "path": "CAD/STEP/Space Mouse _1 v15.step",
+   "mode": "100644",
+   "bytes": 9206892,
+   "git_blob_sha": "0e456bb5c8bb83c5b535b5318462974d4818e9f8",
+   "sha256": "197a39ea564ea2104cb32f20b5125301b79254d52f6c77b3955e396ce211cb0a"
+  },
+  {
+   "path": "CAD/STLs/Base_bottom.stl",
+   "mode": "100644",
+   "bytes": 328984,
+   "git_blob_sha": "c792504c650b3fa4b3e7bc5f4e6b61ce3a26ebdd",
+   "sha256": "794d0739ab90160a42d2601f142745e947a5d17b6265a33442e369256631601e"
+  },
+  {
+   "path": "CAD/STLs/Base_middle_plate.stl",
+   "mode": "100644",
+   "bytes": 175884,
+   "git_blob_sha": "f756a7d5c2069bb6630289b0c3e9d363f62cbfb8",
+   "sha256": "c4604b813b86f1fbeacf9e5f31db0c59a07b7af503c0d87e3f7969f7ed579844"
+  },
+  {
+   "path": "CAD/STLs/Base_top.stl",
+   "mode": "100644",
+   "bytes": 1026884,
+   "git_blob_sha": "d22f4b6b30b286fb700117486c0d8494ccc9e10b",
+   "sha256": "e2cab5f3060e7cdd8a43575f395571f4c09c25357f7676d13efa909e536c3c55"
+  },
+  {
+   "path": "CAD/STLs/Buttons.stl",
+   "mode": "100644",
+   "bytes": 181684,
+   "git_blob_sha": "1e8ad42484b902bc965b8c4a286cf4704a047d78",
+   "sha256": "d000acee0cff91d217ae93a324082aec759b69df457a8ee0d3f6849c49aeef67"
+  },
+  {
+   "path": "CAD/STLs/Knob.stl",
+   "mode": "100644",
+   "bytes": 338884,
+   "git_blob_sha": "dff17c56248a4562b927e0d49d3c7c33a410e053",
+   "sha256": "362854344a69d41ed79903b11116865e814443256235635447bb23d3e2d544c8"
+  },
+  {
+   "path": "CAD/STLs/Stem_bottom.stl",
+   "mode": "100644",
+   "bytes": 108784,
+   "git_blob_sha": "2939cd011dd76d5bd09d1a7698f9cbf8699aa245",
+   "sha256": "30330a35e54ace014a7aab9892b8d59fcd99401f58adf91dbed4cc7794eac4cb"
+  },
+  {
+   "path": "CAD/STLs/Stem_middle.stl",
+   "mode": "100644",
+   "bytes": 205584,
+   "git_blob_sha": "c1fbef75f57a2abffa4865a5f8716256cbf9720d",
+   "sha256": "617a916e168f23c928adb2c2d569951fee20bcc5c55725627fa540dd7bbb5944"
+  },
+  {
+   "path": "CAD/STLs/Stem_top.stl",
+   "mode": "100644",
+   "bytes": 257684,
+   "git_blob_sha": "fcc861ebcc48c6b6019fd61968ad1aa37e6c7f74",
+   "sha256": "30678d9c2e753268c0914504295fe0b67e32917b5da3cfc72800ba53b2d4dbe6"
+  },
+  {
+   "path": "Code/Fusion360 Add-in/Send Home/Send Home.manifest",
+   "mode": "100644",
+   "bytes": 256,
+   "git_blob_sha": "1b692c30f95a3bda1291b60de386448d1dea3f8a",
+   "sha256": "c3faa6da2561ef4ba12afef38676fa02a7e083b239da6c5e5862ca8f9957106d"
+  },
+  {
+   "path": "Code/Fusion360 Add-in/Send Home/Send Home.py",
+   "mode": "100755",
+   "bytes": 2889,
+   "git_blob_sha": "c4778fb7e4da8adc3244d6a2655591dc67c70439",
+   "sha256": "dfd0c905278425c68c3057bdc3c2c26f2ac9c01425177fd97a402c902958208a"
+  },
+  {
+   "path": "Code/Fusion360 Add-in/Send Home/resources/16x16.png",
+   "mode": "100755",
+   "bytes": 474,
+   "git_blob_sha": "c18250a935fb739d5651b499e03ede8a65f0e9b4",
+   "sha256": "954ee61594ef211cac16bd56acde2846466d7e43072bb31dd8c630a7e975f5ec"
+  },
+  {
+   "path": "Code/Fusion360 Add-in/Send Home/resources/32x32.png",
+   "mode": "100755",
+   "bytes": 1067,
+   "git_blob_sha": "f6b4c187364add7a55e106f1a5d7bd20ff77f7b0",
+   "sha256": "f49287f5b249fa2da6ca180ef513b7a9aa8aa012b20f3e8ce7a666830c40a2f7"
+  },
+  {
+   "path": "Code/Fusion360 Add-in/Send Home/resources/64x64.png",
+   "mode": "100755",
+   "bytes": 1972,
+   "git_blob_sha": "ed1ae276ca4eb5a06999f3e340cabec2f571653a",
+   "sha256": "6aa5e13a4a481092b7e8a4a70900c54840a4f3f30a160200843c6e542ca96a9c"
+  },
+  {
+   "path": "Code/diy-spacemouse.ino",
+   "mode": "100644",
+   "bytes": 3424,
+   "git_blob_sha": "7ddd9c7fde24012c4ad0f55b563305eae16f1c23",
+   "sha256": "5bd7e18e541be94fb9cd2265a3de928e867a7a100cb233a1338f181aeddb1793"
+  },
+  {
+   "path": "Images/Spacemouse_Thumbnail@2x.png",
+   "mode": "100755",
+   "bytes": 1754013,
+   "git_blob_sha": "e7a04d7f845616d1b44b41f1da6d8d3a79958f66",
+   "sha256": "7e1583157ec97b3ef3d442fd204a320756e40d44748e61a5d319c770611b087c"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 20849,
+   "git_blob_sha": "cbe5ad1670406e4402217edfb82d2c56af7e8631",
+   "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 737,
+   "git_blob_sha": "484bd59aa71b4c167c1bb55de366e1654eb2faf0",
+   "sha256": "2355c3fe476b7925d38884136ad8c02114588fca9b10cd04123e7bae58227586"
+  },
+  {
+   "path": "Resources/diy-spacemouse _wiring diagram.pdf",
+   "mode": "100644",
+   "bytes": 52983,
+   "git_blob_sha": "00e46d979a0f124e19075bf36c53ff67233f6d76",
+   "sha256": "455e9514903623a36d472a335f9ce499f32e96b67ac0342d74cf248eaaec0205"
+  }
+ ],
+ "excluded_from_mirror": []
+}
